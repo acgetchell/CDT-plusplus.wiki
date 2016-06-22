@@ -1,6 +1,6 @@
 Nice to have you on board! Here's a quick overview of the physics behind CDT:
 
-- Spacetime is constructed using a lattices of simplices
+- Spacetime is constructed using a lattices of simplices (Regge calculus)
 - Simplices are n-dimensional triangles
 - Curvature of a D-dimensional Delaunay lattice is concentrated on the co-dimension 2 simplices, or “bones"
 - The Ricci scalar can be expressed as the deficit angle between the co-dimension 1 faces around the bones, times the Areas of the faces

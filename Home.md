@@ -30,3 +30,7 @@ http://slides.com/adamgetchell/causal-dynamical-triangulations-3-4#/
 The full details may be found here:
 
 http://arxiv.org/pdf/hep-th/0105267v1.pdf
+
+A reading list of CDT, including foundations and latest results, may be found in this Zotero public group:
+
+https://www.zotero.org/groups/causal-dynamical-triangulations

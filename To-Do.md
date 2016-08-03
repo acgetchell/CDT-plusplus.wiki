@@ -13,6 +13,15 @@
 - [ ] 3+1 foliation
 - [ ] S4 Bulk action
 - [ ] 4D Ergodic moves
+    - [ ] 2,4 moves
+    - [ ] 4,2 moves
+    - [ ] 3,3 moves
+    - [ ] 4,6 moves
+    - [ ] 6,4 moves
+    - [ ] 2,8 moves
+    - [ ] 8,2 moves
 - [ ] Initialize two masses
+    - [ ] Mass in CDT
+    - [ ] Fixed distance
 - [ ] Shortest path algorithm
 - [ ] Einstein tensor

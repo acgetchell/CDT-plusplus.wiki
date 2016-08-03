@@ -15,7 +15,7 @@ Here's a quick overview of the physics behind CDT:
 ![path](https://cloud.githubusercontent.com/assets/434849/6726142/d64695c8-cdd0-11e4-9b03-33c28f9de430.png)
 
 - The path integral is summed over all inequivalent triangulations
-- There is a well-defined Wick-rotation $t\leftarrow -i\tau$ to evaluate path integral
+- There is a well-defined Wick-rotation $tau\leftarrow -i\tau$ to evaluate path integral
 - Specify initial manifold, final manifold, find all ways to fill in space
 - Pachner moves + Metropolis algorithm pick out inequivalent triangulations
 - Transition amplitudes calculable

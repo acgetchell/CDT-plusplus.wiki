@@ -7,7 +7,7 @@
     - [x] 2,6 move
     - [x] 6,2 move
     - [ ] 4,4 move
-- [ ] 3D Metropolis algorithm
+- [ ] 3D Metropolis algorithm class
     - [ ] Efficient functors/function pointers/functionoids to moves
     - [ ] RAII class
     - [ ] Exception-safety
@@ -30,6 +30,7 @@
     - [ ] 6,4 moves
     - [ ] 2,8 moves
     - [ ] 8,2 moves
+- [ ] 4D Metropolis algorithm class (or generalize 3D one)
 - [ ] Initialize two masses
     - [ ] Mass in CDT
     - [ ] Fixed distance

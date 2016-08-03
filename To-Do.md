@@ -4,7 +4,8 @@
     - [x] 2,6 move
     - [x] 6,2 move
     - [ ] 4,4 move
-- [ ] Metropolis algorithm
+- [ ] 3D Metropolis algorithm
+    - [ ] Efficient functors/function pointers/functionoids
     - [ ] RAII class
     - [ ] Exception-safety
 - [ ] [HDF5][31] output

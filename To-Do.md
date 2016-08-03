@@ -1,6 +1,12 @@
 - [ ] 3D Ergodic moves
-    [ ] 4,4 move
+    - [x] 2,3 move
+    - [x] 3,2 move
+    - [x] 2,6 move
+    - [x] 6,2 move
+    - [ ] 4,4 move
 - [ ] Metropolis algorithm
+    - [ ] RAII class
+    - [ ] Exception-safety
 - [ ] [HDF5][31] output
 - [ ] 4D Simplex
 - [ ] 4D Spherical triangulation

@@ -1,0 +1,12 @@
+- [ ] 3D Ergodic moves
+    [ ] 4,4 move
+- [ ] Metropolis algorithm
+- [ ] [HDF5][31] output
+- [ ] 4D Simplex
+- [ ] 4D Spherical triangulation
+- [ ] 3+1 foliation
+- [ ] S4 Bulk action
+- [ ] 4D Ergodic moves
+- [ ] Initialize two masses
+- [ ] Shortest path algorithm
+- [ ] Einstein tensor

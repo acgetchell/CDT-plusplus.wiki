@@ -1,3 +1,6 @@
+- [x] 3D Simplicial Manifold class
+    - [x] Auto-updating GeometryInfo data structure
+    - [x] Move and copy ctors and assignment operators, dtors (Big 5)
 - [ ] 3D Ergodic moves
     - [x] 2,3 move
     - [x] 3,2 move
@@ -8,8 +11,14 @@
     - [ ] Efficient functors/function pointers/functionoids to moves
     - [ ] RAII class
     - [ ] Exception-safety
-- [ ] [HDF5][31] output
-- [ ] 4D Simplex
+- [ ] HDF5 output
+    - [ ] Resumable file schema
+    - [ ] Data saves and integrity
+    - [ ] Export to data stores
+- [ ] Visualization
+    - [ ] HDF5 input
+    - [ ] Which 3D or 4D visualizer(s)?
+- [ ] 4D Simplicial Manifold class
 - [ ] 4D Spherical triangulation
 - [ ] 3+1 foliation
 - [ ] S4 Bulk action

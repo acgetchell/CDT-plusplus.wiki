@@ -1,4 +1,6 @@
-Nice to have you on board! Here's a quick overview of the physics behind CDT:
+Nice to have you on board! Checkout the sidebar for useful links.
+
+Here's a quick overview of the physics behind CDT:
 
 - Spacetime is constructed using a lattices of simplices (Regge calculus)
 - Simplices are n-dimensional triangles

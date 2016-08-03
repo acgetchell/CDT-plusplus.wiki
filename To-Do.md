@@ -1,5 +1,5 @@
 - [x] 3D Simplicial Manifold class
-    - [x] Auto-updating GeometryInfo data structure
+    - [x] Auto-updating GeometryInfo struct
     - [x] Move and copy ctors and assignment operators, dtors (Big 5)
 - [ ] 3D Ergodic moves
     - [x] 2,3 move

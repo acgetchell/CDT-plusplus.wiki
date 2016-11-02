@@ -24,5 +24,5 @@ Moves are defined as functions within the SimplicialManifold. Currently an S3Tri
 
 Moves typically invalidate the Delaunay triangulation, and may also fail. To deal with the former, once a move has been done on the triangulation only functions of the underlying triangulation data structure class are used. To deal with the latter, a MoveManager RAII class is used which takes in the triangulation and a function pointer/closure of the intended move.
 
-The intended design of the RAII class is that a copy of the SimplicialManifold is made, the move is attempted, and if the move's postconditions are successful, the copy is swapped with the original.
+**Design of MoveManager** The intended design of the RAII class is that a copy of the SimplicialManifold is made, the move is attempted, and if the move's postconditions are successful, the copy is swapped with the original.
 

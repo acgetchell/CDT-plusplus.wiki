@@ -1,4 +1,4 @@
-[Contributing](https://github.com/acgetchell/CDT-plusplus/blob/master/CONTRIBUTING.md)
+[Contributing](https://github.com/acgetchell/CDT-plusplus/blob/master/CONTRIBUTING.md)  
 [Design](https://github.com/acgetchell/CDT-plusplus/wiki/Design)  
 [To Do](https://github.com/acgetchell/CDT-plusplus/wiki/To-Do)  
 [Talk](http://slides.com/adamgetchell/causal-dynamical-triangulations-3-4#/)  

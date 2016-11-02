@@ -22,7 +22,10 @@ The possible (ergodic) moves depends upon the SimplicialManifold, in particular 
 
 Moves are defined as functions within the SimplicialManifold. Currently an S3Triangulation is defined, a 3 dimensional spherical Delaunay Triangulation.
 
+**Design of Moves** It is intended that moves perform move assignment/move constructor operations on the SimplicalManifold.
+
 Moves typically invalidate the Delaunay triangulation, and may also fail. To deal with the former, once a move has been done on the triangulation only functions of the underlying triangulation data structure class are used. To deal with the latter, a MoveManager RAII class is used which takes in the triangulation and a function pointer/closure of the intended move.
 
 **Design of MoveManager** The intended design of the RAII class is that a copy of the SimplicialManifold is made, the move is attempted, and if the move's postconditions are successful, the copy is swapped with the original.
 
+**Design of SimplicialManifold** If the SimplicialManifold is move-assigned or move-constructed, then this is as a result of an ergodic move being performed (hopefully within the MoveManager). Thus, the SimplicialManifold needs to update its GeometryInfo. However, if it is copy-constructed or copy-assigned, then no updates are needed.

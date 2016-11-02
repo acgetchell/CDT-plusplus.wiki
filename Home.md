@@ -36,3 +36,7 @@ http://arxiv.org/pdf/hep-th/0105267v1.pdf
 A reading list of CDT, including foundations and latest results, may be found in this Zotero public group:
 
 https://www.zotero.org/groups/causal-dynamical-triangulations
+
+Finally, here's a nicely accessible blog post, written by Jonah Miller, one of my collaborators:
+
+http://www.thephysicsmill.com/2013/10/13/causal-dynamical-triangulations/

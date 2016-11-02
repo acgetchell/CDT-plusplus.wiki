@@ -8,7 +8,7 @@ So the basic unit is a simulation. A simulation is an algorithm (e.g. Metropolis
 
 The geometry of the simplicial manifold determines the type of ergodic moves that can be run on it, as well as the CDT action used in the algorithm.
 
-The program cdt-opt is intended to show the main logic without all of the extras needed.
+The program `cdt-opt` is intended to show the main logic without all of the extras needed.
 
 The first thing that happens is that an n-dimensional ball (and later, torus) is generated using CGAL.
 

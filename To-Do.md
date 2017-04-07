@@ -7,10 +7,10 @@
     - [x] 2,6 move
     - [x] 6,2 move
     - [ ] 4,4 move
-- [ ] 3D Metropolis algorithm class
-    - [ ] Efficient functors/function pointers/functionoids to moves
-    - [ ] RAII class
-    - [ ] Exception-safety
+- [x] 3D Metropolis algorithm class
+    - [x] Efficient FunctionRefs to moves
+    - [x] RAII class
+    - [x] Exception-safety
 - [ ] HDF5 output
     - [ ] Resumable file schema
     - [ ] Data saves and integrity

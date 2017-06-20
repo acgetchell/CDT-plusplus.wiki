@@ -27,7 +27,7 @@ Here's a quick overview of the physics behind CDT:
 
 Here's a recent talk I have gave about the work:
 
-http://slides.com/adamgetchell/causal-dynamical-triangulations-3-4#/
+http://slides.com/adamgetchell/causal-dynamical-triangulations-3-4/
 
 The full details may be found here:
 
